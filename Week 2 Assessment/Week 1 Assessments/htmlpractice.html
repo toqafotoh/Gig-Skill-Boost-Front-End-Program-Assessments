@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Practice</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+<header class="header">
+    <div class="header__left">
+        <div class="header__text">
+            <h1 class="header__title">
+                I'm Rayan Adlrdard
+                <br/><span class="header__highlight" style="color: #FFB400">Front-end</span> Developer
+            </h1>
+            <p class="header__description">
+                Lorem Ipsum Dolor Sit Amet, Consectetur Adipiscing Elit. Et, Volutpat
+                Feugiat Placerat Lobortis. Natoque Rutrum Semper Sed Suspendisse
+                Nunc Lectus.
+            </p>
+        </div>
+
+        <div class="header__button">
+            <a class="header__link" href="#contact">Hire Me →</a>
+        </div>
+    </div>
+
+    <img class="header__image" src="assets/images/Your Image 1.png" alt="Personal Photo" width="100px" />
+</header>
+
+    <main>
+        <section class="services">
+            <div class="services__text">
+                <h2 class="services__title">My Services</h2>
+                <p class="services__description">
+                    Amet Minim Mollit Non Deserunt Ullamco Est Sit Aliqua Dolor
+                    Do Amet Sint. Velit Officia Consequat Duis Enim Velit Mollit.
+                    Lorem Ipsum
+                </p>
+            </div>
+
+            <div class="services__cards">
+                <div class="services__row">
+                    <div class="card">
+                        <img class="card__image" src="assets/images/coding.svg" alt="Web Development" width="50px" />
+                        <h3 class="card__title">Web Development</h3>
+                        <p class="card__description">Blog, E-Commerce</p>
+                    </div>
+
+                    <div class="card">
+                        <img class="card__image" src="assets/images/illustration.svg" alt="UI/UX Design" width="50px" />
+                        <h3 class="card__title">UI/UX Design</h3>
+                        <p class="card__description">Mobile App, Website Design</p>
+                    </div>
+
+                    <div class="card">
+                        <img class="card__image" src="assets/images/Microphone.svg" alt="Sound Design" width="50px" />
+                        <h3 class="card__title">Sound Design</h3>
+                        <p class="card__description">Voice Over, Beat Making</p>
+                    </div>
+                </div>
+
+                <div class="services__row">
+                    <div class="card">
+                        <img class="card__image" src="assets/images/game-development.svg" alt="Game Design" width="50px" />
+                        <h3 class="card__title">Game Design</h3>
+                        <p class="card__description">Character Design, Props & Objects</p>
+                    </div>
+
+                    <div class="card">
+                        <img class="card__image" src="assets/images/Photographer.svg" alt="Photography" width="50px" />
+                        <h3 class="card__title">Photography</h3>
+                        <p class="card__description">Portrait, Product Photography</p>
+                    </div>
+
+                    <div class="card">
+                        <h3 class="card__title">Advertising</h3>
+                        <p class="card__description">
+                            Lorem Ipsum Dolor Sit Amet,
+                            Consectetur Adipiscing Elit. Vitae
+                            Nulla Diam In Ac Dictum A Urna
+                            Viverra Morbi.
+                        </p>
+                        <button class="card__button">ORDER NOW ></button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="portfolio">
+            <div class="portfolio__text">
+                <h2 class="portfolio__title">My Portfolio</h2>
+                <p class="portfolio__description">
+                    Amet Minim Mollit Non Deserunt Ullamco Est Sit Aliqua Dolor
+                    Do Amet Sint. Velit Officia Consequat Duis Enim Velit Mollit.
+                    Lorem Ipsum
+                </p>
+            </div>
+
+            <div class="portfolio__cards">
+                <div class="portfolio__row">
+                    <div class="portfolio__item">
+                        <img class="portfolio__image" src="assets/images/Image(20).png" alt="Portfolio 1" width="100px" />
+                    </div>
+                    <div class="portfolio__item">
+                        <img class="portfolio__image" src="assets/images/Image.png" alt="Portfolio 2" width="100px" />
+                    </div>
+                    <div class="portfolio__item">
+                        <img class="portfolio__image" src="assets/images/Image (2).png" alt="Portfolio 3" width="100px" />
+                    </div>
+                </div>
+
+                <div class="portfolio__row">
+                    <div class="portfolio__item">
+                        <img class="portfolio__image" src="assets/images/Image (4).png" alt="Portfolio 4" width="100px" />
+                    </div>
+                    <div class="portfolio__item">
+                        <img class="portfolio__image" src="assets/images/Image (7).png" alt="Portfolio 5" width="100px" />
+                    </div>
+                    <div class="portfolio__item">
+                        <img class="portfolio__image" src="assets/images/Image (9).png" alt="Portfolio 6" width="100px" />
+                    </div>
+                </div>
+
+                <div class="portfolio__row">
+                    <div class="portfolio__item">
+                        <img class="portfolio__image" src="assets/images/Image (10).png" alt="Portfolio 7" width="100px" />
+                    </div>
+                    <div class="portfolio__item">
+                        <img class="portfolio__image" src="assets/images/Image (13).png" alt="Portfolio 8" width="100px" />
+                    </div>
+                    <div class="portfolio__item">
+                        <img class="portfolio__image" src="assets/images/Image (14).png" alt="Portfolio 9" width="100px" />
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact" id="contact">
+            <div class="contact__message">
+                 <h2 class="contact__message-title">Leave Us Your Info</h2>
+
+                <form class="message-form" action="#" method="post">
+
+                    <label class="message-form__label" for="name">Your Full Name: (Required)</label>
+                    <input class="message-form__input" type="text" id="name" name="name" placeholder="Your Name" required />
+
+                    <label class="message-form__label" for="email">Your Email: (Required)</label>
+                    <input class="message-form__input" type="email" id="email" name="email" placeholder="Your Email" required />
+
+                    <label class="message-form__label" for="subject">Subject:</label>
+                    <input class="message-form__input" type="text" id="subject" name="subject" placeholder="Subject" />
+
+                    <label class="message-form__label" for="message">Your Message:</label>
+                    <textarea class="message-form__textarea" id="message" name="message" placeholder="Your Message" required></textarea>
+
+                    <button class="message-form__button" type="submit">Send Message</button>
+                </form>
+            </div>
+
+            <section class="contact__info">
+                <h2 class="contact__info-title">Contact Me</h2>
+
+                <div class="contact-card">
+                     <div class="contact-card__icon"><i class="contact-card__symbol fa-solid fa-location-dot"></i></div>
+
+                    <div class="contact-card__labels">
+                        <p class="contact-card__label">Country:</p>
+                        <p class="contact-card__label">City:</p>
+                        <p class="contact-card__label">Street:</p>
+                    </div>
+                    <div class="contact-card__values">
+                        <p class="contact-card__value">Bangladesh</p>
+                        <p class="contact-card__value">Dhaka</p>
+                        <p class="contact-card__value">35 Vhatara, Badda</p>
+                    </div>
+                </div>
+
+                <div class="contact-card">
+                     <div class="contact-card__icon"><i class="contact-card__symbol fa-solid fa-envelope"></i></div>
+
+                    <div class="contact-card__labels">
+                        <p class="contact-card__label">Email:</p>
+                        <p class="contact-card__label">Skype:</p>
+                        <p class="contact-card__label">Telegram:</p>
+                    </div>
+                    <div class="contact-card__values">
+                        <p class="contact-card__value">Youremail@Gmail.Com</p>
+                        <p class="contact-card__value">@Yourusername</p>
+                        <p class="contact-card__value">@Yourusername</p>
+                    </div>
+                </div>
+
+                <div class="contact-card">
+                    <div class="contact-card__icon"><i class="contact-card__symbol fa-solid fa-mobile-screen-button"></i></div>
+                    <div class="contact-card__labels">
+                        <p class="contact-card__label">Services:</p>
+                        <p class="contact-card__label">Office:</p>
+                        <p class="contact-card__label">Personal:</p>
+                    </div>
+                    <div class="contact-card__values">
+                        <p class="contact-card__value">15369</p>
+                        <p class="contact-card__value">+58 (021)356 587 235</p>
+                        <p class="contact-card__value">+58 (021)356 587 235</p>
+                    </div>
+                </div>
+            </section>
+        </section>
+
+    </main>
+        <div class="logos">
+            <img class="logos__image" src="assets/images/Frame (2).svg" alt="first svg" />
+            <img class="logos__image" src="assets/images/Frame (1).svg" alt="second svg"/>
+            <img class="logos__image" src="assets/images/Frame (3).svg" alt="third svg"/>
+            <img class="logos__image" src="assets/images/Frame.svg" alt="fourth svg"/>
+        </div>
+    <footer class="footer">
+
+        <p class="footer__text">© 2024 Rayan Adlrdard. All Rights Reserved.</p>
+    </footer>
+</body>
+</html>
